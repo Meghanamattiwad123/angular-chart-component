@@ -1,0 +1,372 @@
+.title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* ================= COLUMN ================= */
+
+.bar-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 60px;
+  height: 320px;
+}
+
+.bar-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.bar {
+  width: 80px;
+  border-radius: 10px 10px 0 0;
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  transition: transform 0.3s ease;
+}
+
+.bar:hover {
+  transform: scale(1.08);
+}
+
+.value {
+  position: absolute;
+  top: 6px;
+  font-weight: bold;
+  color: white;
+}
+
+.label {
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+/* ================= PIE ================= */
+
+.pie-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 30px;
+}
+
+.pie-chart {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  margin-bottom: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.legend {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.legend-item {
+  font-size: 14px;
+}
+
+.legend-color {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  margin-right: 6px;
+  border-radius: 2px;
+}
+
+/* ================= LINE ================= */
+
+.line-container {
+  position: relative;
+  height: 300px;
+  border-left: 2px solid #ccc;
+  border-bottom: 2px solid #ccc;
+  margin: 40px auto;
+  width: 80%;
+  overflow: visible;
+}
+
+.line-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+polyline {
+  fill: none;
+  stroke: #1976d2;
+  stroke-width: 1.5;
+  vector-effect: non-scaling-stroke;
+}
+
+/* points */
+
+.point {
+  position: absolute;
+  transform: translate(-50%, -50%);
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  background: white;
+  border: 2px solid #1976d2;
+  border-radius: 50%;
+  display: block;
+}
+.title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* ================= COLUMN ================= */
+
+.bar-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 60px;
+  height: 320px;
+}
+
+.bar-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.bar {
+  width: 80px;
+  border-radius: 10px 10px 0 0;
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  transition: transform 0.3s ease;
+}
+
+.bar:hover {
+  transform: scale(1.08);
+}
+
+.value {
+  position: absolute;
+  top: 6px;
+  font-weight: bold;
+  color: white;
+}
+
+.label {
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+/* ================= PIE ================= */
+
+.pie-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 30px;
+}
+
+.pie-chart {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  margin-bottom: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.legend {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.legend-item {
+  font-size: 14px;
+}
+
+.legend-color {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  margin-right: 6px;
+  border-radius: 2px;
+}
+
+/* ================= LINE ================= */
+
+.line-container {
+  position: relative;
+  height: 300px;
+  border-left: 2px solid #ccc;
+  border-bottom: 2px solid #ccc;
+  margin: 40px auto;
+  width: 80%;
+  overflow: visible;
+}
+
+.line-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+polyline {
+  fill: none;
+  stroke: #1976d2;
+  stroke-width: 1.5;
+  vector-effect: non-scaling-stroke;
+}
+
+/* points */
+
+.point {
+  position: absolute;
+  transform: translate(-50%, -50%);
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  background: white;
+  border: 2px solid #1976d2;
+  border-radius: 50%;
+  display: block;
+}
+.title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* ================= COLUMN ================= */
+
+.bar-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 60px;
+  height: 320px;
+}
+
+.bar-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.bar {
+  width: 80px;
+  border-radius: 10px 10px 0 0;
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  transition: transform 0.3s ease;
+}
+
+.bar:hover {
+  transform: scale(1.08);
+}
+
+.value {
+  position: absolute;
+  top: 6px;
+  font-weight: bold;
+  color: white;
+}
+
+.label {
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+/* ================= PIE ================= */
+
+.pie-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 30px;
+}
+
+.pie-chart {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  margin-bottom: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.legend {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.legend-item {
+  font-size: 14px;
+}
+
+.legend-color {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  margin-right: 6px;
+  border-radius: 2px;
+}
+
+/* ================= LINE ================= */
+
+.line-container {
+  position: relative;
+  height: 300px;
+  border-left: 2px solid #ccc;
+  border-bottom: 2px solid #ccc;
+  margin: 40px auto;
+  width: 80%;
+  overflow: visible;
+}
+
+.line-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+polyline {
+  fill: none;
+  stroke: #1976d2;
+  stroke-width: 1.5;
+  vector-effect: non-scaling-stroke;
+}
+
+/* points */
+
+.point {
+  position: absolute;
+  transform: translate(-50%, -50%);
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  background: white;
+  border: 2px solid #1976d2;
+  border-radius: 50%;
+  display: block;
+}

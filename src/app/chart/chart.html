@@ -1,0 +1,53 @@
+<h2 class="title">{{ chartOptions?.title }}</h2>
+
+<!-- COLUMN CHART -->
+<div class="bar-container" *ngIf="chartOptions?.type === 'column'">
+  <div class="bar-wrapper" *ngFor="let item of chartOptions?.series">
+    <div
+      class="bar"
+      [style.height.px]="item.value * 3"
+      [style.background]="item.color || '#1976d2'"
+    >
+      <span class="value">{{ item.value }}</span>
+    </div>
+    <div class="label">{{ item.name }}</div>
+  </div>
+</div>
+
+<!-- PIE CHART -->
+<div class="pie-wrapper" *ngIf="chartOptions?.type === 'pie'">
+  <div
+    class="pie-chart"
+    [style.background]="getPieGradient()"
+  ></div>
+
+  <div class="legend">
+    <div class="legend-item" *ngFor="let item of chartOptions?.series">
+      <span
+        class="legend-color"
+        [style.background]="item.color || '#1976d2'"
+      ></span>
+      {{ item.name }} ({{ item.value }})
+    </div>
+  </div>
+</div>
+
+<!-- LINE CHART -->
+<div class="line-container" *ngIf="chartOptions?.type === 'line'">
+
+  <!-- SVG LINE -->
+  <svg class="line-svg" viewBox="0 0 100 100" preserveAspectRatio="none">
+    <polyline [attr.points]="linePoints"></polyline>
+  </svg>
+
+  <!-- DOTS -->
+  <div
+    class="point"
+    *ngFor="let item of chartOptions?.series; let i = index"
+    [style.top.%]="getYPosition(item.value)"
+    [style.left.%]="getXPosition(i)"
+  >
+    <span class="dot"></span>
+  </div>
+
+</div>
